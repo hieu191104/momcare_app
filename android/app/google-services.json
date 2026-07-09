@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "229718285851",
+    "project_id": "momcare-app-236f8",
+    "storage_bucket": "momcare-app-236f8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:229718285851:android:cf78b34ba023ff51b462be",
+        "android_client_info": {
+          "package_name": "com.example.momcareapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBFSel89sBWeVWh4wL41hhlv9KuLomUDZc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
